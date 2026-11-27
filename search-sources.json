@@ -1,0 +1,18 @@
+{
+ "note": "2026-11 实测可用；其余 24 个候选源全部不可用",
+ "keyword": "庆余年",
+ "sources": [
+  {
+   "name": "建安",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "ms": 860,
+   "n": 20
+  },
+  {
+   "name": "百度(apibdzy)",
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
+   "ms": 1950,
+   "n": 2
+  }
+ ]
+}
